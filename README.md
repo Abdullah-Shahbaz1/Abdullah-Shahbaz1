@@ -1,36 +1,75 @@
-# Hi, I'm Abdullah Shahbaz
+# Hi, I'm Abdullah Shahbaz 👋
 
-![AI & ML](https://img.shields.io/badge/Focus-AI%20%26%20Machine%20Learning-0A66C2?style=for-the-badge)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
+### Artificial Intelligence Student | Machine Learning & Deep Learning Enthusiast
 
-Machine Learning Engineer & BS Artificial Intelligence Student focused on building end-to-end Machine Learning, Deep Learning, and FastAPI solutions.
+I'm a **BS Artificial Intelligence student** interested in developing practical AI solutions and building end-to-end projects. My work and learning focus on Machine Learning, Deep Learning, Computer Vision, and backend development for AI-powered applications.
+
+I enjoy working with data, developing predictive models, exploring intelligent systems, and turning machine learning experiments into practical applications.
 
 ---
 
-## About Me
+## 🧠 Areas of Interest
 
-- Building practical ML pipelines from data preprocessing and feature engineering to model evaluation, serialization, and API deployment.
-- Focused on clean, reproducible workflows and turning trained models into production-ready inference endpoints.
-- Open to remote Machine Learning internships and entry-level AI/ML opportunities.
-
----
-
-## Tech Stack
-
-| Category | Technologies |
-| :--- | :--- |
-| **Languages & OS** | Python, SQL, C++, Linux (Ubuntu) |
-| **ML & Data Science** | Scikit-Learn, Pandas, NumPy, Matplotlib, Seaborn, SciPy, Joblib |
-| **Deep Learning & CV** | PyTorch, TensorFlow/Keras, OpenCV, Ultralytics YOLOv8 |
-| **Backend & Deployment** | FastAPI, Uvicorn, Pydantic |
+- **Machine Learning:** Data preprocessing, exploratory data analysis, model development, and evaluation.
+- **Deep Learning:** Neural networks and deep learning architectures.
+- **Computer Vision:** Image processing, object detection, and visual recognition.
+- **Backend Development:** Building APIs and integrating trained ML models into applications.
 
 ---
 
-## Core Capabilities
+## 🛠️ Technical Skills
 
-- **Tabular ML & Modeling:** Feature engineering, leakage-safe pipelines, cross-validation, threshold tuning, and model serialization.
-- **Deep Learning & Vision:** Neural networks, transfer learning, object detection, segmentation, and image processing workflows.
-- **API Serving:** Structured request/response schemas with Pydantic and fast inference endpoints via FastAPI and Uvicorn.
+### Programming Languages & Core Tools
+- Python
+- SQL
+- C++
+
+### Data Science & Machine Learning
+- NumPy
+- Pandas
+- Scikit-learn
+- SciPy
+- Matplotlib
+- Seaborn
+- Joblib
+
+### Deep Learning & Computer Vision
+- PyTorch
+- TensorFlow
+- Keras
+- OpenCV
+- Ultralytics YOLOv8
+
+### Backend Development & APIs
+- FastAPI
+- Uvicorn
+- Pydantic
+
+### Development Environment
+- Linux (Ubuntu)
+
+---
+
+## 🚀 What I'm Working Towards
+
+- Strengthening my foundations in Machine Learning and Deep Learning.
+- Building practical AI and Computer Vision projects.
+- Developing complete ML workflows, from data preparation to model evaluation.
+- Integrating machine learning models into applications through APIs.
+- Improving my problem-solving and software development skills.
+
+---
+
+## 🎯 My Approach
+
+I believe in learning by building. My goal is to understand the concepts behind AI technologies and apply them to practical problems through well-structured, reproducible, and useful projects.
+
+---
+
+## 📫 Connect With Me
+
+- **GitHub:** [Abdullah-Shahbaz1](https://github.com/Abdullah-Shahbaz1)
+
+---
+
+*Always learning, building, and exploring the possibilities of Artificial Intelligence.*
